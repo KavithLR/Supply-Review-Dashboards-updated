@@ -1,0 +1,104 @@
+/* Tells the browser to render native form controls (select, scrollbars) for the active theme. */
+html {
+  color-scheme: light;
+}
+html[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+:root {
+  --color-royal: #2a62b9;
+  --color-royal-dark: #1d4a8a;
+  --color-royal-light: #c5dffc;
+  --color-teal: #529781;
+  --color-teal-dark: #3c7061;
+  --color-teal-light: #d7eee8;
+  --color-sky: #649ec6;
+  --color-sky-dark: #45799d;
+  --color-sky-light: #deebf3;
+  --color-orange: #ef8733;
+  --color-orange-dark: #b36524;
+  --color-orange-light: #fbe6cf;
+  --color-gold: #f4bb43;
+  --color-gold-dark: #c29130;
+  --color-gold-light: #fcf0d3;
+  --color-off-white: #f2f2f2;
+  --color-gray-light: #d8d8d8;
+  --color-gray-mid: #a5a5a5;
+  --color-charcoal: #262626;
+  --color-white: #ffffff;
+  --color-rag-red: #c62828;
+  --color-rag-amber: #ef8733;
+  --color-rag-green: #2e7d32;
+
+  --page-bg: var(--color-off-white);
+  --card-bg: var(--color-white);
+  --text-primary: var(--color-charcoal);
+  --text-secondary: var(--color-gray-mid);
+  --border: 1px solid var(--color-gray-light);
+  --shadow: 0 2px 12px rgba(38, 38, 38, 0.06);
+  --shadow-hover: 0 6px 20px rgba(42, 98, 185, 0.12);
+  --radius-card: 18px;
+  --radius-sm: 10px;
+  /* ITC supply review UI: one sans stack end-to-end (headings, body, controls) */
+  --font: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  --chart-grid: #e8e8e8;
+  --chart-axis: #6a6a6a;
+  --chart-planned-bar: var(--color-sky-light);
+  --chart-produced-bar: var(--color-teal);
+  --chart-line-adherence: var(--color-royal);
+  --chart-line-attainment: var(--color-charcoal);
+  --tooltip-bg: #ffffff;
+  --tooltip-border: var(--color-gray-light);
+  --ref-heat-1: #ffcdd2;
+  --ref-heat-2: #ffe0b2;
+  --ref-heat-3: #c8e6c9;
+  --ref-heat-4: #1b5e20;
+  --ref-heat-t4: #ffffff;
+}
+
+[data-theme='dark'] {
+  --page-bg: #121417;
+  --card-bg: #1c1f24;
+  --text-primary: #f2f2f2;
+  --text-secondary: #a5a5a5;
+  --border: 1px solid #2e3238;
+  --shadow: 0 2px 16px rgba(0, 0, 0, 0.35);
+  --shadow-hover: 0 8px 28px rgba(42, 98, 185, 0.25);
+  --chart-grid: #2e3238;
+  --chart-axis: #b0b0b0;
+  --chart-planned-bar: #2d3a48;
+  --chart-produced-bar: #3d5c52;
+  --chart-line-adherence: #7eb0ff;
+  --chart-line-attainment: #e2e2e2;
+  --tooltip-bg: #262626;
+  --tooltip-border: #3d4249;
+  --ref-heat-1: #5a3036;
+  --ref-heat-2: #5a4a2d;
+  --ref-heat-3: #2a4a30;
+  --ref-heat-4: #66bb6a;
+  --ref-heat-t4: #0a1a0a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--page-bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font);
+}
